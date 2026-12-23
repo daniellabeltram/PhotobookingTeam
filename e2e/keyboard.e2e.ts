@@ -1,5 +1,6 @@
 // Keyboard-only booking of a Portraits session (story 019 #4, 002 #16). Only keyboard events after page load.
-import { test, expect, type Locator, type Page } from "@playwright/test";
+import type { Locator, Page } from "@playwright/test";
+import { test, expect } from "./support/test";
 import { AVAILABLE_DAY } from "./support/flow";
 import { CLIENT } from "../tests/helpers/seed";
 

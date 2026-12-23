@@ -1,5 +1,5 @@
 // Must-have 1: happy path for each session type through the confirmation screen and email (stories 001, 005, 007, 008, 009, 020).
-import { test, expect } from "@playwright/test";
+import { test, expect } from "./support/test";
 import { acceptPolicies, reachPoliciesStep, submitBooking } from "./support/flow";
 import { adminApi, ensureMiniDay } from "./support/admin";
 import { emailFolders, emailsMentioning, icsFor } from "./support/outbox";

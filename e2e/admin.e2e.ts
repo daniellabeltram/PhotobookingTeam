@@ -1,5 +1,5 @@
 // Admin: login required (010), approve/decline (013, 020), cancel frees the slot (013 #4), blocked dates (015), CSV (016).
-import { test, expect } from "@playwright/test";
+import { test, expect } from "./support/test";
 import { adminApi, adminLogin, adminLoggedIn, seedBooking, WINDOW_FROM, WINDOW_TO } from "./support/admin";
 import { apiFor } from "./support/flow";
 import { firstOpenSlot, parseCsv } from "../tests/helpers/builders";

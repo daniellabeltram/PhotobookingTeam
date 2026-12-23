@@ -1,5 +1,6 @@
 // Axe scans on every page (story 019 #1, #2, #3). Fails on serious or critical WCAG 2.1 A/AA violations.
-import { test, expect, type Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import { test, expect } from "./support/test";
 import AxeBuilder from "@axe-core/playwright";
 import { acceptPolicies, chooseSession, fillIntake, pickFirstDayAndTime, submitBooking } from "./support/flow";
 import { adminLoggedIn, adminApi, seedBooking } from "./support/admin";
