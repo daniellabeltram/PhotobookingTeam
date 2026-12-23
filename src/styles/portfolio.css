@@ -1,0 +1,16 @@
+/* Portfolio gallery (portfolio.html) */
+.portfolio { max-width: 1200px; margin: 0 auto; padding: var(--space-6) var(--space-4) var(--space-8); }
+.portfolio-intro { max-width: 44rem; margin-bottom: var(--space-6); }
+.portfolio-eyebrow { font-size: var(--text-small); line-height: var(--text-small-lh); font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-primary); margin-bottom: var(--space-2); }
+.portfolio-intro .lede { font-size: 1.125rem; color: var(--color-text-muted); }
+.portfolio-cta { margin-top: var(--space-4); }
+.gallery { list-style: none; margin: 0; padding: 0; columns: 1; column-gap: var(--space-3); }
+@media (min-width: 600px) { .gallery { columns: 2; } }
+@media (min-width: 960px) { .gallery { columns: 3; } }
+.gallery li { break-inside: avoid; margin: 0 0 var(--space-3); }
+.gallery a { display: block; border-radius: var(--radius-sm); overflow: hidden; }
+.gallery img { display: block; width: 100%; height: auto; background: var(--color-sand); }
+.portfolio-credit { margin-top: var(--space-6); }
+.site-header .inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); flex-wrap: wrap; }
+.site-nav { display: flex; gap: var(--space-4); }
+.site-nav a { display: inline-flex; align-items: center; min-height: var(--tap); }

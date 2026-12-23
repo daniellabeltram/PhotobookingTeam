@@ -12,6 +12,7 @@ export default defineConfig({
         main: resolve(import.meta.dirname, 'index.html'),
         policies: resolve(import.meta.dirname, 'policies.html'),
         privacy: resolve(import.meta.dirname, 'privacy.html'),
+        portfolio: resolve(import.meta.dirname, 'portfolio.html'),
         admin: resolve(import.meta.dirname, 'admin/index.html'),
         passwordTool: resolve(import.meta.dirname, 'admin/password-tool.html'),
       },

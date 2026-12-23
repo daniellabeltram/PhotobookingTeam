@@ -37,7 +37,7 @@ test.describe("Accessibility: client pages", () => {
     await scan(page, "step 5 confirmation");
   });
 
-  for (const path of ["/policies.html", "/privacy.html"]) {
+  for (const path of ["/policies.html", "/privacy.html", "/portfolio.html"]) {
     test(`${path}`, async ({ page }) => {
       await page.goto(path);
       await expect(page.getByRole("heading", { level: 1 })).toHaveCount(1);
