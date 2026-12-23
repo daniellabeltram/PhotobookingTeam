@@ -11,6 +11,3 @@
 .gallery a { display: block; border-radius: var(--radius-sm); overflow: hidden; }
 .gallery img { display: block; width: 100%; height: auto; background: var(--color-sand); }
 .portfolio-credit { margin-top: var(--space-6); }
-.site-header .inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); flex-wrap: wrap; }
-.site-nav { display: flex; gap: var(--space-4); }
-.site-nav a { display: inline-flex; align-items: center; min-height: var(--tap); }
