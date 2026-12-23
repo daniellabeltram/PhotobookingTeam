@@ -26,6 +26,12 @@
 # serves itself at /api/* through its own config.path. Add redirects only if a
 # page moves.
 
+# Short address for the portfolio: /portfolio serves portfolio.html.
+[[redirects]]
+  from   = "/portfolio"
+  to     = "/portfolio.html"
+  status = 200
+
 # Security headers for every static response.
 # Note: headers here apply to static files; function responses set their own
 # headers in netlify/lib/http.ts (no-store, noindex).
