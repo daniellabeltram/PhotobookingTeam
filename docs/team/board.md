@@ -27,3 +27,4 @@ Maintained by the `orchestrator`. Status values: todo · doing · review · done
 | 2026-11-25 | Defaults pending Daniella: TOTP required in production; minimal new-booking email to Daniella; site-wide cap of 20 bookings/day [PLACEHOLDER]; children's ages optional | Orchestrator (security review) |
 | 2026-11-26 | v1 sends the .ics by email only; no Add to calendar button on the confirmation screen | Orchestrator |
 | 2026-11-26 | Buffer rule: gap between sessions >= the larger of the two buffers | Orchestrator (code review) |
+| 2026-12-23 | Authenticator code made optional in production; admin signs in with email + passphrase unless ADMIN_TOTP_SECRET is set (login rate limiter unchanged) | Daniella |

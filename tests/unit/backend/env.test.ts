@@ -251,8 +251,8 @@ describe("env L-4: any platform context except `dev` refuses local and test", ()
 });
 
 describe("env: TOTP", () => {
-  it("is required in production, optional elsewhere", () => {
-    expect(rule(production({ ADMIN_TOTP_SECRET: undefined }))).toBe("totp_required_in_production");
+  it("is optional in every environment, including production", () => {
+    expect(rule(production({ ADMIN_TOTP_SECRET: undefined }))).toBeNull();
     expect(rule(preview())).toBeNull();
     expect(rule({ APP_ENV: "local" })).toBeNull();
   });

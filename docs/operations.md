@@ -29,7 +29,7 @@ Set under Site configuration, Environment variables. Never choose "same value fo
 | `ADMIN_EMAIL` | no | Daniella's email | test address | test address | Yes |
 | `ADMIN_PASSWORD_HASH` | yes | her real hash | a different test hash | a different test hash | Yes |
 | `ADMIN_SESSION_SECRET` | yes | own random value | different random value | different random value | Yes |
-| `ADMIN_TOTP_SECRET` | yes | **required** (the app refuses to start without it) | optional | optional | Yes |
+| `ADMIN_TOTP_SECRET` | yes | optional (if set, sign-in also needs the 6-digit code) | optional | optional | Yes |
 | `PUBLIC_BASE_URL` | no | `https://book.daniellabeltram.photography` [PLACEHOLDER domain] | leave unset (falls back to Netlify's `URL`) | leave unset | Yes |
 | `PAYMENT_LINK_OVERRIDE_URL` | no | **not set** | optional test link | optional | Yes |
 | `RATE_LIMIT_DISABLED` | no | **not set** | `1` only while running the concurrency test, then remove | not set | Yes |

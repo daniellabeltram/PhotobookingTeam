@@ -32,7 +32,6 @@ export type EnvRule =
   | "password_hash_invalid"
   | "password_hash_dev"
   | "password_hash_iterations"
-  | "totp_required_in_production"
   | "totp_secret_invalid";
 
 export class EnvError extends Error {
@@ -206,7 +205,7 @@ export function readEnv(src: Source = process.env, platform: PlatformInfo = {}):
 
   const adminTotpSecret = val(src, "ADMIN_TOTP_SECRET");
   if (adminTotpSecret && !/^[A-Z2-7]{16,}=*$/i.test(adminTotpSecret.replace(/\s+/g, ""))) throw new EnvError("totp_secret_invalid");
-  if (isProd && !adminTotpSecret) throw new EnvError("totp_required_in_production");
+  // Optional everywhere (Daniella's decision, 2026-12-23): unset means sign-in with email + passphrase only.
   if (isDeployed && adminTotpSecret) {
     const norm = adminTotpSecret.replace(/\s+/g, "").toUpperCase();
     if (DENIED_TOTP_SECRETS.some((d) => norm === d || norm.startsWith(d))) throw new EnvError("totp_secret_denied");
